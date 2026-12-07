@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hypergrad-cert-ot"
+version = "0.1.0"
+description = "A posteriori hypergradient error certification for bilevel entropic optimal transport"
+requires-python = ">=3.11"
+authors = [
+    {name = "Avdhesh Mishra"},
+    {name = "Venkata Siddharth Dhara"},
+]
+dependencies = [
+    "numpy>=2.0",
+    "torch>=2.10",
+]
+
+[project.optional-dependencies]
+baselines = ["regot>=0.0.3"]
+test = ["pytest>=9.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

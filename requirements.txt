@@ -1,0 +1,5 @@
+# Python 3.11 dependencies for the reference implementation.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.0+cpu
+numpy==2.4.6
+pytest==9.1.1
